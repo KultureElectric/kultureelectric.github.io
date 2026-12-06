@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iGuide — Privacy Policy / Datenschutzerklärung</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0d9488;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #0b1220;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 1.8rem; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+    .hidden { display: none; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">iGuide</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-de" onclick="setLang('de')">Deutsch</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <section id="content-en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 6, 2026 · App: <strong>iGuide</strong> (<code>com.kulture.tourguideapp</code>)</p>
+
+        <h2>1. 100% On-Device by Design</h2>
+        <p><strong>iGuide runs completely on your iPhone.</strong> We do not require accounts, do not include advertising or analytics SDKs, do not track you, and do not send your voice, transcripts, or translations to our servers.</p>
+
+        <h2>2. Permissions &amp; On-Device Processing</h2>
+        <ul>
+          <li><strong>Microphone:</strong> Captures the guide's live speech for transcription.</li>
+          <li><strong>On-Device Speech Recognition:</strong> Uses Apple's on-device Speech framework (<code>SpeechAnalyzer</code> / <code>SFSpeechRecognizer</code>) directly on your iPhone.</li>
+          <li><strong>Offline Translation:</strong> Uses Apple's on-device <code>Translation</code> framework to translate text locally.</li>
+          <li><strong>Speech Output:</strong> Uses Apple's <code>AVSpeechSynthesizer</code> to play translated speech through your connected audio output (such as a USB-C audio interface or headphones).</li>
+        </ul>
+
+        <h2>3. Language Model Downloads</h2>
+        <p>When you select a language pair for the first time, iOS downloads Apple's offline speech and translation models directly from Apple. Once downloaded, live translation works completely offline — including in Airplane Mode.</p>
+
+        <h2>4. Local Storage &amp; Optional Session Logs</h2>
+        <p>Your chosen languages, settings, and custom Tour Glossaries stay locally on your iPhone. Optional session recording (transcripts, timing logs, and microphone audio) is <strong>off by default</strong>. If you turn it on in Settings, recordings stay strictly on your iPhone unless you manually tap <strong>Share</strong>. You can delete individual or all saved sessions at any time in Settings.</p>
+
+        <h2>5. Data Collection &amp; Third Parties</h2>
+        <p>We collect <strong>no personal data</strong>, perform <strong>no cross-app tracking</strong>, and do not share or sell any data to third parties.</p>
+
+        <h2>6. Contact</h2>
+        <p>Questions about privacy or support? Reach us at <a href="https://github.com/KultureElectric/kultureelectric.github.io/issues">iGuide Support</a>.</p>
+      </section>
+
+      <section id="content-de" class="hidden" lang="de">
+        <h1>Datenschutzerklärung</h1>
+        <p class="meta">Stand: 6. Dezember 2026 · App: <strong>iGuide</strong> (<code>com.kulture.tourguideapp</code>)</p>
+
+        <h2>1. 100 % lokal auf dem Gerät</h2>
+        <p><strong>iGuide arbeitet vollständig auf Ihrem iPhone.</strong> Wir nutzen keine Benutzerkonten, keine Analyse- oder Werbe-SDKs, kein Tracking und übertragen weder Ihre Stimme noch Transkripte oder Übersetzungen an unsere Server.</p>
+
+        <h2>2. Berechtigungen &amp; lokale Verarbeitung</h2>
+        <ul>
+          <li><strong>Mikrofon:</strong> Nimmt die Sprache der Reiseleitung für die Live-Erkennung auf.</li>
+          <li><strong>Lokale Spracherkennung:</strong> Nutzt Apples On-Device-Speech-Framework (<code>SpeechAnalyzer</code> / <code>SFSpeechRecognizer</code>) direkt auf Ihrem iPhone.</li>
+          <li><strong>Offline-Übersetzung:</strong> Nutzt Apples lokales <code>Translation</code>-Framework direkt auf Ihrem iPhone.</li>
+          <li><strong>Sprachausgabe:</strong> Nutzt Apples <code>AVSpeechSynthesizer</code> zur lokalen Ausgabe über Ihr angeschlossenes Audiogerät (z. B. USB-C-Audiointerface oder Kopfhörer).</li>
+        </ul>
+
+        <h2>3. Einmaliger Download der Sprachmodelle</h2>
+        <p>Bei der ersten Auswahl eines Sprachpaars lädt iOS die benötigten Offline-Sprach- und Übersetzungsmodelle direkt von Apple herunter. Danach funktioniert die Live-Übersetzung komplett offline – auch im Flugmodus.</p>
+
+        <h2>4. Lokale Speicherung &amp; optionale Sitzungsprotokolle</h2>
+        <p>Ihre Spracheinstellungen und selbst angelegten Tour-Glossare bleiben lokal auf Ihrem iPhone. Optionale Sitzungsaufzeichnungen (Transkripte, Protokolle und Mikrofon-Audio) sind <strong>standardmäßig deaktiviert</strong>. Wenn Sie diese Funktion in den Einstellungen aktivieren, bleiben alle Dateien lokal auf Ihrem iPhone, sofern Sie sie nicht aktiv über <strong>Teilen</strong> exportieren. Sie können gespeicherte Sitzungen jederzeit in den Einstellungen löschen.</p>
+
+        <h2>5. Datenerhebung, Tracking &amp; Drittanbieter</h2>
+        <p>Wir erheben <strong>keine personenbezogenen Daten</strong>, führen <strong>kein Tracking</strong> durch und geben keine Daten an Dritte weiter.</p>
+
+        <h2>6. Kontakt &amp; Rechte nach DSGVO</h2>
+        <p>Da alle Daten lokal auf Ihrem Gerät verbleiben, behalten Sie jederzeit die vollständige Kontrolle. Bei Fragen erreichen Sie uns unter <a href="https://github.com/KultureElectric/kultureelectric.github.io/issues">iGuide Support</a>.</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-de').classList.toggle('hidden', lang !== 'de');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('de')) {
+      setLang('de');
+    }
+  </script>
+</body>
+</html>

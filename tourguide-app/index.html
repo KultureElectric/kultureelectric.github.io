@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iGuide — Offline Live Tour Translation for iPhone</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0d9488;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin: 0 0 10px; font-size: 2.1rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    .badge {
+      display: inline-block;
+      background: rgba(13, 148, 136, 0.14);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #0b1220;
+      border-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="badge">100% On-Device · Offline Ready</span>
+      <h1>iGuide</h1>
+      <p>Live offline speech-to-speech translation for tour guides. Choose the speaker language, choose the listener language, and tap Start — powered completely by Apple's on-device Speech and Translation frameworks.</p>
+      <p><strong>Deutsch:</strong> Live-Offline-Sprachübersetzung für Reiseleitungen. Sprechersprache wählen, Empfangssprache wählen, Start drücken – komplett lokal auf dem iPhone.</p>
+      <div class="links">
+        <a class="btn primary" href="privacy-policy.html">Privacy Policy / Datenschutz</a>
+        <a class="btn" href="https://github.com/KultureElectric/kultureelectric.github.io/issues">Support &amp; Feedback</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Support / Hilfe</h2>
+      <ul>
+        <li><strong>Offline setup:</strong> Tap <em>Download</em> once when selecting a new language pair. Afterwards, iGuide works in Airplane Mode.</li>
+        <li><strong>Tour-guide hardware:</strong> For best results with radio transmitters, connect a class-compliant USB-C audio interface (e.g., RØDE AI-Micro) for both microphone input and line/headphone output.</li>
+        <li><strong>Custom Tour Glossaries:</strong> Open Settings → Tour Glossaries to add landmark names, streets, and custom translations.</li>
+        <li><strong>Contact:</strong> Open an issue on <a href="https://github.com/KultureElectric/kultureelectric.github.io/issues">GitHub Support</a>.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
