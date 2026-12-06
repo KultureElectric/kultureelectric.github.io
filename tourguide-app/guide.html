@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iGuide — Setup Guide, Hardware &amp; iOS Requirements</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0d9488;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav a:hover { color: var(--accent); }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 7px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #0b1220;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--text); font-weight: 600; }
+    td { color: var(--muted); }
+    .hidden { display: none; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">iGuide</a>
+      <div class="nav">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+          <button id="btn-de" onclick="setLang('de')">Deutsch</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="content-en">
+      <div class="card">
+        <h1>Setup Guide &amp; Hardware Recommendations</h1>
+        <p>Everything you need to run reliable, 100% offline live tour translation with <strong>iGuide</strong>.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. Quick Start (3 Steps)</h2>
+        <ol>
+          <li><strong>Guide speaks:</strong> Choose the language you speak.</li>
+          <li><strong>Listeners hear:</strong> Choose the language for your guests.</li>
+          <li><strong>Tap Start:</strong> If a model isn't installed yet, tap <em>Download</em> once in the orange banner. Afterward, iGuide works completely offline — even in Airplane Mode.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>2. Recommended Audio Hardware (Radio Transmitters)</h2>
+        <p>On iOS, Bluetooth headsets (such as AirPods) couple microphone input and headphone output together via Bluetooth HFP. For sending translated audio to a tour-guide radio transmitter (Okayo, Retekess, Sennheiser, QuietVOX, VOX Tours, etc.), a <strong>single class-compliant USB-C audio interface</strong> is the most reliable setup:</p>
+        <ul>
+          <li><strong>Recommended compact interface:</strong> <strong>RØDE AI-Micro</strong> (USB-C, dual 3.5mm mic inputs + 3.5mm headphone/line output, driver-free on iPhone).</li>
+          <li><strong>Signal chain:</strong> Wired guide/lav mic → USB-C interface <em>Mic In</em> → iPhone running iGuide → USB-C interface <em>Headphone Out</em> → Tour-guide transmitter <em>Mic In</em>.</li>
+          <li><strong>Avoid clipping on mic-level transmitters:</strong> Most radio transmitters expect a weak mic-level input. If output sounds loud or distorted, use a <strong>3.5mm -25 dB or -30 dB line-to-mic attenuator cable</strong> between the interface output and transmitter input.</li>
+          <li><strong>Silent testing without hardware:</strong> Tap the speaker (mute) button next to Start to test recognition, live translation, and text display without echo feedback.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Better Voices &amp; Custom Tour Glossaries</h2>
+        <ul>
+          <li><strong>Natural TTS voices:</strong> Go to <em>iOS Settings → Accessibility → Spoken Content → Voices</em> and download <strong>Enhanced</strong> or <strong>Premium</strong> voices for your target languages. iGuide automatically picks the highest-quality voice installed.</li>
+          <li><strong>Tour Glossaries:</strong> Open <em>Settings → Tour Glossaries</em> inside iGuide to enable a bundled city pack or create your own glossary with landmark names, common mishearings ("also heard as"), and exact target-language translations.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. iOS Version &amp; Feature Support</h2>
+        <p>iGuide requires <strong>iOS 18.0 or later</strong> and automatically unlocks newer on-device Apple APIs while falling back cleanly on older versions:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>iOS Version</th>
+              <th>Speech Recognition</th>
+              <th>Offline Translation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>iOS 18.0 – 25.x</strong></td>
+              <td>On-device <code>SFSpeechRecognizer</code> (enable Dictation in iOS Settings)</td>
+              <td>Apple offline <code>Translation</code> framework</td>
+            </tr>
+            <tr>
+              <td><strong>iOS 26.0 – 26.3</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code> with in-app model downloads + automatic fallback</td>
+              <td>Apple offline <code>Translation</code> framework</td>
+            </tr>
+            <tr>
+              <td><strong>iOS 26.4+</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code></td>
+              <td>Adds selectable <strong>Low Latency</strong> (default) &amp; <strong>High Fidelity</strong> (Apple Intelligence)</td>
+            </tr>
+            <tr>
+              <td><strong>iOS 27.0+</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code> + native <code>AnalyzerInputConverter</code></td>
+              <td>Low Latency &amp; High Fidelity</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <main id="content-de" class="hidden" lang="de">
+      <div class="card">
+        <h1>Einrichtung, Hardware-Empfehlungen &amp; iOS-Anforderungen</h1>
+        <p>Alles, was du für zuverlässige, 100 % offline laufende Live-Übersetzungen mit <strong>iGuide</strong> brauchst.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. Schnellstart (3 Schritte)</h2>
+        <ol>
+          <li><strong>Sprechersprache:</strong> Sprache der Reiseleitung wählen.</li>
+          <li><strong>Empfangssprache:</strong> Zielsprache für die Gäste wählen.</li>
+          <li><strong>Start tippen:</strong> Falls ein Sprachmodell noch fehlt, einmal im orangenen Banner auf <em>Laden</em> tippen. Danach funktioniert iGuide komplett offline – auch im Flugmodus.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>2. Empfohlene Audio-Hardware (Funk-Sender)</h2>
+        <p>Unter iOS koppeln Bluetooth-Headsets (z. B. AirPods) Mikrofoneingang und Kopfhörerausgang (Bluetooth HFP). Für die Ausgabe an einen Tour-Guide-Funk-Sender (Okayo, Retekess, Sennheiser, QuietVOX, VOX Tours usw.) ist ein <strong>klassenkonformes USB-C-Audiointerface</strong> die stabilste Lösung:</p>
+        <ul>
+          <li><strong>Empfohlenes kompaktes Interface:</strong> <strong>RØDE AI-Micro</strong> (USB-C, 3,5-mm-Mikrofoneingänge + 3,5-mm-Kopfhörerausgang, ohne Treiber am iPhone).</li>
+          <li><strong>Signalkette:</strong> Kabel-Headset / Lavalier-Mikrofon → USB-C-Interface <em>Mic In</em> → iPhone mit iGuide → USB-C-Interface <em>Headphone Out</em> → Tour-Guide-Sender <em>Mic In</em>.</li>
+          <li><strong>Übersteuerung vermeiden:</strong> Viele Funk-Sender erwarten ein schwaches Mikrofonsignal. Falls der Ton zu laut oder verzerrt ist, nutze ein <strong>3,5-mm-Dämpfungskabel (-25 dB oder -30 dB, Line-to-Mic)</strong> zwischen Interface-Ausgang und Sender.</li>
+          <li><strong>Lautlos testen ohne Hardware:</strong> Mit der Stumm-Taste neben Start laufen Spracherkennung, Übersetzung und Live-Text weiter – ideal zum Testen ohne Echo.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Bessere Stimmen &amp; eigene Tour-Glossare</h2>
+        <ul>
+          <li><strong>Natürlichere Stimmen:</strong> Lade unter <em>iOS-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen</em> <strong>Erweiterte</strong> oder <strong>Premium-Stimmen</strong>. iGuide wählt automatisch die beste installierte Stimme.</li>
+          <li><strong>Tour-Glossare:</strong> Unter <em>Einstellungen → Tour-Glossare</em> kannst du Stadtpakete aktivieren oder eigene Wortlisten mit Sehenswürdigkeiten, häufigen Hörfehlern und exakten Übersetzungen anlegen.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. iOS-Versionen &amp; Funktionsumfang</h2>
+        <p>iGuide benötigt mindestens <strong>iOS 18.0</strong> und nutzt automatisch die jeweils neuesten On-Device-Funktionen von Apple:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>iOS-Version</th>
+              <th>Spracherkennung</th>
+              <th>Offline-Übersetzung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>iOS 18.0 – 25.x</strong></td>
+              <td>Lokaler <code>SFSpeechRecognizer</code> (Diktierfunktion in iOS-Einstellungen)</td>
+              <td>Apple Offline-<code>Translation</code></td>
+            </tr>
+            <tr>
+              <td><strong>iOS 26.0 – 26.3</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code> mit In-App-Download + automatischem Fallback</td>
+              <td>Apple Offline-<code>Translation</code></td>
+            </tr>
+            <tr>
+              <td><strong>iOS 26.4+</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code></td>
+              <td>Zusätzlich wählbar: <strong>Niedrige Latenz</strong> (Standard) &amp; <strong>Hohe Qualität</strong> (Apple Intelligence)</td>
+            </tr>
+            <tr>
+              <td><strong>iOS 27.0+</strong></td>
+              <td>Apple <code>SpeechAnalyzer</code> + nativer <code>AnalyzerInputConverter</code></td>
+              <td>Niedrige Latenz &amp; Hohe Qualität</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-de').classList.toggle('hidden', lang !== 'de');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('de')) {
+      setLang('de');
+    }
+  </script>
+</body>
+</html>
